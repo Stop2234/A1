@@ -1,0 +1,6 @@
+case;fastest_algorithm;fastest_time_us;fewest_symbols_algorithm;fewest_symbols
+almost_sorted;ternary_string_quick_sort;194.92;msd_radix_sort;14630
+common_prefix;ternary_string_quick_sort;445.67;ternary_string_quick_sort;145926
+random;ternary_string_quick_sort;305.87;msd_radix_sort;14454
+reversed;ternary_string_quick_sort;156.02;msd_radix_sort;14454
+sorted;ternary_string_quick_sort;155.55;msd_radix_sort;14454
